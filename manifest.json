@@ -1,0 +1,31 @@
+{
+  "slug": "mercado-livre-buybox-velocity-pricing-arbitr",
+  "name": "Mercado Livre Buybox Velocity & Pricing Arbitrage Guard",
+  "platform": "apify",
+  "niche": "Apify Store • E-commerce Intelligence",
+  "pitch_summary": "Automates real-time tracking of Buybox ownership and competitor pricing shifts to trigger dynamic repricing alerts based on your specific net-margin floor. It calculates the exact 'Velocity Loss' when a competitor captures the Buybox, allowing for automated inventory re-allocation or price adjustment.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "track_buybox_ownership",
+    "calculate_competitor_price_gap",
+    "trigger_repricing_webhook"
+  ],
+  "sample_payload": {
+    "mlb_item_id": "MLB123456789",
+    "min_margin_threshold": 0.15,
+    "competitor_seller_ids": [
+      "SELLER_A",
+      "SELLER_B"
+    ],
+    "check_frequency_minutes": 15,
+    "enable_auto_alert": true,
+    "currency": "BRL"
+  },
+  "scopes": [
+    "api:read",
+    "api:write",
+    "dataset:read",
+    "webhook:create"
+  ],
+  "payment_url": "https://buy.stripe.com/9B66oJ0NHf4C3tW6g39MY2c"
+}
